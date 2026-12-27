@@ -23,7 +23,7 @@ It is **not** an official TikTok repository and does not contain TikTok's propri
 - Gift names, coin values, third-party catalogue fields and image URLs are retained as **reference metadata only**.
 - Image URLs point to their existing providers. This repository does not download, mirror, rehost or redistribute those images.
 - No TikTok MP4s, animations, audio, logos, screenshots or other binary media were copied into this repository.
-- The five supplied MP4 reference examples remain in `ravaunrichards/Temporary-animations-gifts-references-live-gifts`; `catalog/REFERENCE_TWIN_MAP.json` preserves their repository and path connections.
+- The five MP4 example records preserve the repository and path values recorded in the source crosswalk (`ravaunrichards/Temporary-animations-gifts-references-live-gifts`). GitHub returned 404 when that repository was checked through the current connection, so the files' present availability and permissions could not be verified in this migration; no media files were copied.
 - TikTok names, artwork, animation expression, sounds, marks and UI must not be treated as TIKORA production deliverables. Create independent TIKORA naming, artwork, motion and audio, and obtain documented rights where applicable.
 
 ## TIKORA integration contract

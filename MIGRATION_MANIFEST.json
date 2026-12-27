@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0.0",
+  "migratedAt": "2026-12-27",
+  "sourceRepository": "ravaunrichards/Tikora",
+  "sourceBranch": "main",
+  "destinationRepository": "ravaunrichards/Tiktok_Assets",
+  "destinationBranch": "main",
+  "scope": "TikTok-related reference documentation, reference-gift metadata, provider-hosted image URLs, and TIKORA reference crosswalk",
+  "transferredFiles": [
+    {
+      "sourcePath": "assets/tikora-original-assets/docs/TIKTOK_FEATURE_SURFACE_MAP.md",
+      "sourceBlobSha": "80b423f7040957d2e600ed683f7df16fae8c1a7d",
+      "destinationPath": "docs/TIKTOK_FEATURE_SURFACE_MAP.md",
+      "kind": "research-document"
+    },
+    {
+      "sourcePath": "assets/tikora-original-assets/docs/TIKTOK_RESEARCH_AND_REFERENCE_BOUNDARIES.md",
+      "sourceBlobSha": "d9c37249ced42b6526fda19b75aaad965bce1094",
+      "destinationPath": "docs/TIKTOK_RESEARCH_AND_REFERENCE_BOUNDARIES.md",
+      "kind": "rights-and-provenance-document"
+    },
+    {
+      "sourcePath": "assets/tikora-original-assets/catalog/REFERENCE_GIFT_INDEX.json",
+      "sourceBlobSha": "7e63e4ec9c19711a87acf98a220e507532fd15dc",
+      "destinationPath": "catalog/REFERENCE_GIFT_INDEX.json",
+      "kind": "enriched-reference-catalogue",
+      "entries": 1687
+    },
+    {
+      "sourcePath": "assets/tikora-original-assets/catalog/REFERENCE_TWIN_MAP.json",
+      "sourceBlobSha": "9493217efa4297eeffbd04dfbb2fbe167de90e3c",
+      "destinationPath": "catalog/REFERENCE_TWIN_MAP.json",
+      "kind": "reference-crosswalk",
+      "entries": 5
+    }
+  ],
+  "validation": {
+    "referenceIndexEntryCount": 1687,
+    "runtimeCatalogueEntryCount": 1687,
+    "matchedReferenceIds": 1687,
+    "unmatchedReferenceIds": 0,
+    "duplicateRuntimeIds": 0,
+    "coinValueMismatches": 0,
+    "twinMapEntries": 5,
+    "externalImageUrlsPreserved": 1687
+  },
+  "preservedConnections": [
+    "TIKORA app runtime remains in ravaunrichards/Tikora/src/gift-catalog.ts as a compatibility adapter for its synchronous module contract and CI checks.",
+    "Existing Supabase gift catalogue, wallet, gifting RPC, ledger, pricing, and realtime gift event flows remain in the TIKORA application and are not moved or duplicated.",
+    "TIKORA original artwork catalogue remains owned by the TIKORA original asset library; this repository is reference-only.",
+    "Five user-supplied MP4 examples remain in ravaunrichards/Temporary-animations-gifts-references-live-gifts and are referenced by the crosswalk; they are not copied or rehosted.",
+    "Provider-hosted image URLs and detail-page URLs are metadata links only; no third-party media files are bundled."
+  ]
+}

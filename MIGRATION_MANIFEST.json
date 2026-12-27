@@ -48,7 +48,16 @@
     "TIKORA app runtime remains in ravaunrichards/Tikora/src/gift-catalog.ts as a compatibility adapter for its synchronous module contract and CI checks.",
     "Existing Supabase gift catalogue, wallet, gifting RPC, ledger, pricing, and realtime gift event flows remain in the TIKORA application and are not moved or duplicated.",
     "TIKORA original artwork catalogue remains owned by the TIKORA original asset library; this repository is reference-only.",
-    "Five user-supplied MP4 examples remain in ravaunrichards/Temporary-animations-gifts-references-live-gifts and are referenced by the crosswalk; they are not copied or rehosted.",
+    "The five MP4 example repository/path values from the original crosswalk are preserved; the named repository returned GitHub 404 during this run, so current file availability/permissions remain unverified and no media files were copied.",
     "Provider-hosted image URLs and detail-page URLs are metadata links only; no third-party media files are bundled."
+  ],
+  "externalReferenceVerification": [
+    {
+      "repository": "ravaunrichards/Temporary-animations-gifts-references-live-gifts",
+      "status": "NOT_VERIFIED",
+      "verificationResult": "GitHub repository lookup returned 404 through the connected account.",
+      "referenceEntries": 5,
+      "handling": "Repository/path strings retained verbatim in catalog/REFERENCE_TWIN_MAP.json; binary media not copied."
+    }
   ]
 }
